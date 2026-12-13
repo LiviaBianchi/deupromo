@@ -9,7 +9,7 @@ Página única, mobile-first, para entrada no grupo geral de ofertas no WhatsApp
 
 ## Antes de publicar
 
-- Troque `https://chat.whatsapp.com/COLE-O-LINK-DO-GRUPO-AQUI` em `index.html` pelo convite real do grupo.
+- Link do grupo configurado: `https://chat.whatsapp.com/DMALv9ikXYRJ5tW3mNhlTq`
 - O Pixel da Meta `27561016593596015` já está configurado: `PageView` ao abrir e `Lead` no clique do CTA.
 
 ## Publicar
