@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFFFF">
+  <title>Deu Promo · Ofertas, cupons e bugs no WhatsApp</title>
+  <meta name="description" content="Entre grátis no grupo Deu Promo e receba ofertas, cupons e bugs de preço direto no seu WhatsApp. Curadoria manual, sem spam.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Deu Promo · Ofertas, cupons e bugs no WhatsApp">
+  <meta property="og:description" content="Cupons, bugs e as melhores promoções da internet chegam no seu WhatsApp todos os dias.">
+  <meta property="og:image" content="../og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="preload" as="image" href="../logo.svg" type="image/svg+xml" fetchpriority="high">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '27561016593596015');
+    fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --surface: #F7F7F3;
+      --border: #E4E4DD;
+      --text: #171717;
+      --muted: #5C5C5C;
+      --subtle: #6E6E6E;
+      --lime: #C5F531;
+      --lime-hover: #D2FF4B;
+      --on-lime: #171717;
+      --display: "Baloo 2", system-ui, sans-serif;
+      --body: "Inter", system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { margin: 0; }
+
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      overflow-x: hidden;
+      background:
+        radial-gradient(120% 55% at 50% 112%, rgba(197, 245, 49, .22), rgba(197, 245, 49, 0) 62%),
+        radial-gradient(80% 45% at 50% -8%, rgba(23, 23, 23, .035), rgba(23, 23, 23, 0) 62%),
+        var(--bg);
+      color: var(--text);
+      font-family: var(--body);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      opacity: .7;
+      background-image:
+        linear-gradient(rgba(23, 23, 23, .05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(23, 23, 23, .05) 1px, transparent 1px);
+      background-size: 44px 44px;
+      -webkit-mask-image: radial-gradient(ellipse 80% 72% at 50% 42%, #000 18%, transparent 76%);
+      mask-image: radial-gradient(ellipse 80% 72% at 50% 42%, #000 18%, transparent 76%);
+    }
+
+    .app {
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ticker {
+      flex: none;
+      display: flex;
+      align-items: center;
+      height: calc(29px + env(safe-area-inset-top));
+      padding-top: env(safe-area-inset-top);
+      overflow: hidden;
+      background: var(--lime);
+      color: var(--on-lime);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .ticker__track {
+      display: flex;
+      width: max-content;
+      animation: ticker 26s linear infinite;
+      will-change: transform;
+    }
+
+    .ticker__track span { flex: none; }
+
+    .ticker b {
+      padding: 0 11px;
+      font-weight: 400;
+      opacity: .42;
+    }
+
+    @keyframes ticker {
+      to { transform: translateX(-50%); }
+    }
+
+    .hero {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 430px;
+      margin: 0 auto;
+      padding: clamp(16px, 3.5vh, 34px) 20px calc(clamp(16px, 3.5vh, 30px) + env(safe-area-inset-bottom));
+      text-align: center;
+    }
+
+    .reveal {
+      opacity: 0;
+      animation: rise .65s cubic-bezier(.22, .68, .32, 1) var(--d, 0s) forwards;
+    }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 20px;
+      border-radius: 20px;
+      background: #0B0B0B;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, .08),
+        0 18px 38px rgba(23, 23, 23, .16);
+    }
+
+    .logo {
+      display: block;
+      width: clamp(210px, 60vw, 270px);
+      height: auto;
+      filter: drop-shadow(0 0 20px rgba(197, 245, 49, .12));
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 15px 0 0;
+      padding: 6px 12px 6px 6px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .eyebrow img {
+      width: 22px;
+      height: 22px;
+      flex: none;
+      border-radius: 50%;
+    }
+
+    h1 {
+      margin: 16px 0 0;
+      color: var(--text);
+      font-family: var(--display);
+      font-size: clamp(34px, 9.4vw, 46px);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -.025em;
+      text-wrap: balance;
+    }
+
+    h1 span {
+      display: inline-block;
+      padding: 0 .12em .04em;
+      border-radius: 10px;
+      background: var(--lime);
+      color: var(--on-lime);
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+
+    .sub {
+      max-width: 340px;
+      margin: 13px auto 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+      text-wrap: pretty;
+    }
+
+    .perks {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      width: 100%;
+      max-width: 360px;
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .perks li {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 62px;
+      padding: 9px 4px 8px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+      box-shadow: 0 1px 0 rgba(23, 23, 23, .04);
+      color: var(--text);
+      font-size: 10.5px;
+      font-weight: 600;
+      line-height: 1.15;
+      letter-spacing: .01em;
+    }
+
+    .perks .ico {
+      display: grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      flex: none;
+      border-radius: 50%;
+      background: var(--lime);
+    }
+
+    .perks svg {
+      width: 16px;
+      height: 16px;
+      color: var(--on-lime);
+    }
+
+    .cta {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 360px;
+      min-height: 60px;
+      margin-top: 20px;
+      padding: 0 18px;
+      border-radius: 16px;
+      background: var(--lime);
+      color: var(--on-lime);
+      font-family: var(--body);
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -.01em;
+      text-decoration: none;
+      box-shadow:
+        0 4px 0 #171717,
+        0 12px 28px rgba(23, 23, 23, .14);
+      transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+    }
+
+    .cta::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      animation: halo 3.2s ease-out infinite;
+    }
+
+    @keyframes halo {
+      0%, 55% { box-shadow: 0 0 0 0 rgba(197, 245, 49, .55); }
+      100% { box-shadow: 0 0 0 16px rgba(197, 245, 49, 0); }
+    }
+
+    .cta:hover {
+      background: var(--lime-hover);
+      transform: translateY(-1px);
+      box-shadow:
+        0 5px 0 #171717,
+        0 16px 32px rgba(23, 23, 23, .16);
+    }
+
+    .cta:active {
+      transform: translateY(3px);
+      box-shadow:
+        0 1px 0 #171717,
+        0 4px 10px rgba(23, 23, 23, .1);
+    }
+
+    .cta:focus-visible {
+      outline: 3px solid var(--text);
+      outline-offset: 3px;
+    }
+
+    .cta svg { flex: none; }
+
+    .micro {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 11.5px;
+      line-height: 1.4;
+    }
+
+    .trust {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      margin: 5px 0 0;
+      color: var(--subtle);
+      font-size: 11px;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    .trust .sep {
+      color: var(--lime);
+      font-size: 14px;
+      line-height: 1;
+    }
+
+    @media (max-height: 720px) {
+      .logo { width: clamp(200px, 58vw, 250px); }
+      .brand { padding: 12px 18px; }
+      .perks .ico { width: 28px; height: 28px; }
+      .perks svg { width: 15px; height: 15px; }
+      .eyebrow { margin-top: 12px; }
+      h1 { margin-top: 12px; font-size: clamp(32px, 8.8vw, 40px); }
+      .sub { margin-top: 10px; font-size: 13px; }
+      .perks { margin-top: 14px; }
+      .perks li { min-height: 56px; padding: 7px 3px 6px; }
+      .cta { margin-top: 16px; min-height: 56px; }
+    }
+
+    @media (max-height: 610px) {
+      .hero { padding-top: 12px; padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
+      .logo { width: 185px; }
+      .brand { padding: 10px 16px; }
+      .eyebrow { margin-top: 9px; padding: 4px 10px 4px 5px; font-size: 9.5px; }
+      .eyebrow img { width: 18px; height: 18px; }
+      h1 { margin-top: 10px; font-size: 31px; }
+      .sub { margin-top: 8px; font-size: 12.5px; line-height: 1.45; }
+      .perks { margin-top: 12px; }
+      .perks li { min-height: 52px; padding: 6px 3px; font-size: 9.5px; }
+      .perks .ico { width: 24px; height: 24px; }
+      .perks svg { width: 14px; height: 14px; }
+      .cta { margin-top: 14px; min-height: 54px; font-size: 16px; }
+      .micro { margin-top: 8px; }
+    }
+
+    @media (max-width: 350px) {
+      .perks li { font-size: 9.5px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; animation: none; }
+      .ticker__track { animation: none; }
+      .cta::before { animation: none; }
+      .cta { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- v2 light -->
+  <div class="app">
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>
+          Ofertas novas todos os dias <b>✦</b> Cupons <b>✦</b> Bugs <b>✦</b> Promoções <b>✦</b> Achados <b>✦</b>
+          Ofertas novas todos os dias <b>✦</b> Cupons <b>✦</b> Bugs <b>✦</b> Promoções <b>✦</b> Achados <b>✦</b>
+          Ofertas novas todos os dias <b>✦</b> Cupons <b>✦</b> Bugs <b>✦</b> Promoções <b>✦</b> Achados <b>✦</b>
+        </span>
+        <span>
+          Ofertas novas todos os dias <b>✦</b> Cupons <b>✦</b> Bugs <b>✦</b> Promoções <b>✦</b> Achados <b>✦</b>
+          Ofertas novas todos os dias <b>✦</b> Cupons <b>✦</b> Bugs <b>✦</b> Promoções <b>✦</b> Achados <b>✦</b>
+          Ofertas novas todos os dias <b>✦</b> Cupons <b>✦</b> Bugs <b>✦</b> Promoções <b>✦</b> Achados <b>✦</b>
+        </span>
+      </div>
+    </div>
+
+    <main class="hero">
+      <div class="brand reveal" style="--d: 0s">
+        <img class="logo" src="../logo.svg" width="885" height="266" alt="Deu Promo — deu promo? corre!" fetchpriority="high">
+      </div>
+
+      <p class="eyebrow reveal" style="--d: .05s">
+        <img src="../icon.png" width="22" height="22" alt="" aria-hidden="true">
+        Grupo gratuito no WhatsApp
+      </p>
+
+      <h1 class="reveal" style="--d: .1s">Preço cheio?<br><span>Nunca mais.</span></h1>
+
+      <p class="sub reveal" style="--d: .16s">Cupons, bugs e as melhores promoções da internet chegam no seu WhatsApp todos os dias. Curadoria manual, sem spam.</p>
+
+      <ul class="perks reveal" style="--d: .2s" aria-label="O que você recebe no grupo">
+        <li>
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.1 2 4 13.6h6.3L9.1 22 20 10.4h-6.3L13.1 2Z" fill="currentColor"/></svg></span>
+          Tempo real
+        </li>
+        <li>
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.2" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span>
+          Curadoria
+        </li>
+        <li>
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11.2 3H5a2 2 0 0 0-2 2v6.2a2 2 0 0 0 .6 1.4l8.6 8.6a2 2 0 0 0 2.8 0l6.2-6.2a2 2 0 0 0 0-2.8L12.6 3.6a2 2 0 0 0-1.4-.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="7.6" cy="7.6" r="1.5" fill="currentColor"/></svg></span>
+          100% grátis
+        </li>
+      </ul>
+
+      <!-- ⚠️ LINK FICTÍCIO: troque pelo convite real do grupo quando tiver -->
+      <a class="cta reveal" style="--d: .26s" href="https://chat.whatsapp.com/COLE-O-LINK-DO-GRUPO-AQUI" target="_blank" rel="noopener noreferrer" onclick="if (window.fbq) fbq('track', 'Lead');">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.074-.149-.668-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.064 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.71.306 1.263.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413"/></svg>
+        Entrar no grupo grátis
+      </a>
+
+      <p class="micro reveal" style="--d: .32s">Grátis • Você confirma a entrada no WhatsApp</p>
+
+      <p class="trust reveal" style="--d: .36s">Sem spam <span class="sep" aria-hidden="true">·</span> Saia quando quiser</p>
+    </main>
+  </div>
+
+  <noscript>
+    <img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=27561016593596015&amp;ev=PageView&amp;noscript=1">
+  </noscript>
+</body>
+</html>

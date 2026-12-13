@@ -2,6 +2,11 @@
 
 Página única, mobile-first, para entrada no grupo geral de ofertas no WhatsApp.
 
+## Versões
+
+- `/` — v1: dark, preto + lima.
+- `/v2/` — v2: light, branco + preto + lima.
+
 ## Antes de publicar
 
 - Troque `https://chat.whatsapp.com/COLE-O-LINK-DO-GRUPO-AQUI` em `index.html` pelo convite real do grupo.
