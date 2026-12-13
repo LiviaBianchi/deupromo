@@ -1,11 +1,6 @@
 # Deu Promo — landing page
 
-Página única, mobile-first, para entrada no grupo geral de ofertas no WhatsApp.
-
-## Versões
-
-- `/` — v1: dark, preto + lima.
-- `/v2/` — v2: light, branco + preto + lima.
+Página única, mobile-first, em modo light, para entrada no grupo geral de ofertas no WhatsApp.
 
 ## Antes de publicar
 

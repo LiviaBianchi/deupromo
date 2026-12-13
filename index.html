@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0B0B0B">
+  <meta name="theme-color" content="#FFFFFF">
   <title>Deu Promo · Ofertas, cupons e bugs no WhatsApp</title>
   <meta name="description" content="Entre grátis no grupo Deu Promo e receba ofertas, cupons e bugs de preço direto no seu WhatsApp. Curadoria manual, sem spam.">
   <meta property="og:type" content="website">
@@ -37,12 +37,12 @@
 
   <style>
     :root {
-      --bg: #0B0B0B;
-      --surface: #171717;
-      --border: #2B2B2B;
-      --text: #FFFFFF;
-      --muted: #B3B3B3;
-      --subtle: #8A8A8A;
+      --bg: #FFFFFF;
+      --surface: #F7F7F3;
+      --border: #E4E4DD;
+      --text: #171717;
+      --muted: #5C5C5C;
+      --subtle: #6E6E6E;
       --lime: #C5F531;
       --lime-hover: #D2FF4B;
       --on-lime: #171717;
@@ -59,8 +59,8 @@
       min-height: 100svh;
       overflow-x: hidden;
       background:
-        radial-gradient(120% 55% at 50% 112%, rgba(197, 245, 49, .05), rgba(197, 245, 49, 0) 62%),
-        radial-gradient(80% 45% at 50% -8%, rgba(255, 255, 255, .055), rgba(255, 255, 255, 0) 62%),
+        radial-gradient(120% 55% at 50% 112%, rgba(197, 245, 49, .08), rgba(197, 245, 49, 0) 62%),
+        radial-gradient(80% 45% at 50% -8%, rgba(23, 23, 23, .035), rgba(23, 23, 23, 0) 62%),
         var(--bg);
       color: var(--text);
       font-family: var(--body);
@@ -74,10 +74,10 @@
       inset: 0;
       z-index: 0;
       pointer-events: none;
-      opacity: .65;
+      opacity: .7;
       background-image:
-        linear-gradient(rgba(255, 255, 255, .035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, .035) 1px, transparent 1px);
+        linear-gradient(rgba(23, 23, 23, .05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(23, 23, 23, .05) 1px, transparent 1px);
       background-size: 44px 44px;
       -webkit-mask-image: radial-gradient(ellipse 80% 72% at 50% 42%, #000 18%, transparent 76%);
       mask-image: radial-gradient(ellipse 80% 72% at 50% 42%, #000 18%, transparent 76%);
@@ -152,9 +152,21 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 20px;
+      border-radius: 20px;
+      background: #0B0B0B;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, .08),
+        0 18px 38px rgba(23, 23, 23, .16);
+    }
+
     .logo {
       display: block;
-      width: clamp(270px, 76vw, 330px);
+      width: clamp(210px, 60vw, 270px);
       height: auto;
     }
 
@@ -189,14 +201,19 @@
       font-family: var(--display);
       font-size: clamp(34px, 9.4vw, 46px);
       font-weight: 800;
-      line-height: .98;
+      line-height: 1.05;
       letter-spacing: -.025em;
       text-wrap: balance;
     }
 
     h1 span {
-      display: block;
-      color: var(--lime);
+      display: inline-block;
+      padding: 0 .12em .04em;
+      border-radius: 10px;
+      background: var(--lime);
+      color: var(--on-lime);
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
     }
 
     .sub {
@@ -230,6 +247,7 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       background: var(--surface);
+      box-shadow: 0 1px 0 rgba(23, 23, 23, .04);
       color: var(--text);
       font-size: 10.5px;
       font-weight: 600;
@@ -237,11 +255,20 @@
       letter-spacing: .01em;
     }
 
-    .perks svg {
-      width: 19px;
-      height: 19px;
+    .perks .ico {
+      display: grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
       flex: none;
-      color: var(--lime);
+      border-radius: 50%;
+      background: var(--lime);
+    }
+
+    .perks svg {
+      width: 16px;
+      height: 16px;
+      color: var(--on-lime);
     }
 
     .cta {
@@ -265,8 +292,8 @@
       letter-spacing: -.01em;
       text-decoration: none;
       box-shadow:
-        0 4px 0 #9CCB1E,
-        0 12px 26px rgba(0, 0, 0, .35);
+        0 4px 0 #171717,
+        0 12px 28px rgba(23, 23, 23, .14);
       transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
     }
 
@@ -275,15 +302,15 @@
       background: var(--lime-hover);
       transform: translateY(-1px);
       box-shadow:
-        0 5px 0 #A6D620,
-        0 14px 30px rgba(0, 0, 0, .4);
+        0 5px 0 #171717,
+        0 16px 32px rgba(23, 23, 23, .16);
     }
 
     .cta:active {
       transform: translateY(3px);
       box-shadow:
-        0 1px 0 #9CCB1E,
-        0 6px 14px rgba(0, 0, 0, .3);
+        0 1px 0 #171717,
+        0 4px 10px rgba(23, 23, 23, .1);
     }
 
     .cta:focus-visible {
@@ -319,7 +346,10 @@
     }
 
     @media (max-height: 720px) {
-      .logo { width: clamp(240px, 68vw, 290px); }
+      .logo { width: clamp(200px, 58vw, 250px); }
+      .brand { padding: 12px 18px; }
+      .perks .ico { width: 28px; height: 28px; }
+      .perks svg { width: 15px; height: 15px; }
       .eyebrow { margin-top: 12px; }
       h1 { margin-top: 12px; font-size: clamp(32px, 8.8vw, 40px); }
       .sub { margin-top: 10px; font-size: 13px; }
@@ -330,14 +360,16 @@
 
     @media (max-height: 610px) {
       .hero { padding-top: 12px; padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
-      .logo { width: 230px; }
+      .logo { width: 185px; }
+      .brand { padding: 10px 16px; }
       .eyebrow { margin-top: 9px; padding: 4px 10px 4px 5px; font-size: 9.5px; }
       .eyebrow img { width: 18px; height: 18px; }
       h1 { margin-top: 10px; font-size: 31px; }
       .sub { margin-top: 8px; font-size: 12.5px; line-height: 1.45; }
       .perks { margin-top: 12px; }
-      .perks li { min-height: 50px; font-size: 9.5px; }
-      .perks svg { width: 17px; height: 17px; }
+      .perks li { min-height: 52px; padding: 6px 3px; font-size: 9.5px; }
+      .perks .ico { width: 24px; height: 24px; }
+      .perks svg { width: 14px; height: 14px; }
       .cta { margin-top: 14px; min-height: 54px; font-size: 16px; }
       .micro { margin-top: 8px; }
     }
@@ -354,6 +386,7 @@
   </style>
 </head>
 <body>
+  <!-- landing light -->
   <div class="app">
     <div class="ticker" aria-hidden="true">
       <div class="ticker__track">
@@ -371,28 +404,30 @@
     </div>
 
     <main class="hero">
-      <img class="logo reveal" style="--d: 0s" src="logo.png" width="885" height="266" alt="Deu Promo — deu promo? corre!" fetchpriority="high">
+      <div class="brand reveal" style="--d: 0s">
+        <img class="logo" src="logo.png" width="885" height="266" alt="Deu Promo — deu promo? corre!" fetchpriority="high">
+      </div>
 
       <p class="eyebrow reveal" style="--d: .05s">
         <img src="icon.png" width="22" height="22" alt="" aria-hidden="true">
         Grupo gratuito no WhatsApp
       </p>
 
-      <h1 class="reveal" style="--d: .1s">Preço cheio?<span>Nunca mais.</span></h1>
+      <h1 class="reveal" style="--d: .1s">Preço cheio?<br><span>Nunca mais.</span></h1>
 
       <p class="sub reveal" style="--d: .16s">Cupons, bugs e as melhores promoções da internet chegam no seu WhatsApp todos os dias. Curadoria manual, sem spam.</p>
 
       <ul class="perks reveal" style="--d: .2s" aria-label="O que você recebe no grupo">
         <li>
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.1 2 4 13.6h6.3L9.1 22 20 10.4h-6.3L13.1 2Z" fill="currentColor"/></svg>
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.1 2 4 13.6h6.3L9.1 22 20 10.4h-6.3L13.1 2Z" fill="currentColor"/></svg></span>
           Tempo real
         </li>
         <li>
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.2" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.2" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span>
           Curadoria
         </li>
         <li>
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11.2 3H5a2 2 0 0 0-2 2v6.2a2 2 0 0 0 .6 1.4l8.6 8.6a2 2 0 0 0 2.8 0l6.2-6.2a2 2 0 0 0 0-2.8L12.6 3.6a2 2 0 0 0-1.4-.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="7.6" cy="7.6" r="1.5" fill="currentColor"/></svg>
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11.2 3H5a2 2 0 0 0-2 2v6.2a2 2 0 0 0 .6 1.4l8.6 8.6a2 2 0 0 0 2.8 0l6.2-6.2a2 2 0 0 0 0-2.8L12.6 3.6a2 2 0 0 0-1.4-.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="7.6" cy="7.6" r="1.5" fill="currentColor"/></svg></span>
           100% grátis
         </li>
       </ul>
