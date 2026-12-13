@@ -59,7 +59,7 @@
       min-height: 100svh;
       overflow-x: hidden;
       background:
-        radial-gradient(120% 55% at 50% 112%, rgba(197, 245, 49, .13), rgba(197, 245, 49, 0) 62%),
+        radial-gradient(120% 55% at 50% 112%, rgba(197, 245, 49, .05), rgba(197, 245, 49, 0) 62%),
         radial-gradient(80% 45% at 50% -8%, rgba(255, 255, 255, .055), rgba(255, 255, 255, 0) 62%),
         var(--bg);
       color: var(--text);
@@ -99,8 +99,9 @@
       height: calc(29px + env(safe-area-inset-top));
       padding-top: env(safe-area-inset-top);
       overflow: hidden;
-      background: var(--lime);
-      color: var(--on-lime);
+      background: var(--surface);
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
       font-size: 10px;
       font-weight: 700;
       letter-spacing: .16em;
@@ -120,7 +121,8 @@
     .ticker b {
       padding: 0 11px;
       font-weight: 400;
-      opacity: .42;
+      color: var(--lime);
+      opacity: 1;
     }
 
     @keyframes ticker {
@@ -154,7 +156,6 @@
       display: block;
       width: clamp(270px, 76vw, 330px);
       height: auto;
-      filter: drop-shadow(0 0 26px rgba(197, 245, 49, .16));
     }
 
     .eyebrow {
@@ -265,37 +266,24 @@
       text-decoration: none;
       box-shadow:
         0 4px 0 #9CCB1E,
-        0 14px 38px rgba(197, 245, 49, .18);
+        0 12px 26px rgba(0, 0, 0, .35);
       transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
     }
 
-    .cta::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      pointer-events: none;
-      animation: halo 3.2s ease-out infinite;
-    }
-
-    @keyframes halo {
-      0%, 55% { box-shadow: 0 0 0 0 rgba(197, 245, 49, .35); }
-      100% { box-shadow: 0 0 0 16px rgba(197, 245, 49, 0); }
-    }
 
     .cta:hover {
       background: var(--lime-hover);
       transform: translateY(-1px);
       box-shadow:
         0 5px 0 #A6D620,
-        0 18px 44px rgba(197, 245, 49, .22);
+        0 14px 30px rgba(0, 0, 0, .4);
     }
 
     .cta:active {
       transform: translateY(3px);
       box-shadow:
         0 1px 0 #9CCB1E,
-        0 6px 16px rgba(197, 245, 49, .12);
+        0 6px 14px rgba(0, 0, 0, .3);
     }
 
     .cta:focus-visible {
@@ -361,7 +349,6 @@
     @media (prefers-reduced-motion: reduce) {
       .reveal { opacity: 1; animation: none; }
       .ticker__track { animation: none; }
-      .cta::before { animation: none; }
       .cta { transition: none; }
     }
   </style>
