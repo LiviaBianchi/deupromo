@@ -4,7 +4,7 @@ Página única, mobile-first, em modo light, para entrada no grupo geral de ofer
 
 ## Antes de publicar
 
-- Link do grupo configurado: `https://chat.whatsapp.com/DndhzltDQuR1H59Uxkz1I8`
+- Link do grupo configurado: `https://chat.whatsapp.com/IvEtxO1J2JL35ln6XF4bko`
 - O Pixel da Meta `27561016593596015` já está configurado: `PageView` ao abrir e `Lead` no clique do CTA.
 
 ## Publicar
